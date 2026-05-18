@@ -5,11 +5,11 @@ import SwiftUI
 
 public struct GrayPartView: View {
     
-    let url: URL
-    let closeAction: () -> Void
-    let keepOpenedAction: () -> Void
+    private let url: URL
+    private let closeAction: () -> Void
+    private let keepOpenedAction: () -> Void
     
-    init(_ url: URL, closeAction: @escaping () -> Void, keepOpenedAction: @escaping () -> Void) {
+    public init(_ url: URL, closeAction: @escaping () -> Void, keepOpenedAction: @escaping () -> Void) {
         self.url = url
         self.closeAction = closeAction
         self.keepOpenedAction = keepOpenedAction
