@@ -9,19 +9,18 @@ public struct GrayPartView: View {
     private let closeAction: () -> Void
     private let keepOpenedAction: () -> Void
     
-    public init(_ url: URL, closeAction: @escaping () -> Void, keepOpenedAction: @escaping () -> Void) {
+    public init(url: URL, closeAction: @escaping () -> Void, keepOpenedAction: @escaping () -> Void) {
         self.url = url
         self.closeAction = closeAction
         self.keepOpenedAction = keepOpenedAction
     }
-    
     
     public var body: some View {
         ZStack {
             Color.black.ignoresSafeArea()
             
             VStack(spacing: 0) {
-                GrayPartViewRepresentable(url, closeAction: closeAction, keepOpenAction: keepOpenedAction)
+                GrayPartViewRepresentable(grayURL: url, closeAction: closeAction, keepOpenAction: keepOpenedAction)
             }
         }
     }

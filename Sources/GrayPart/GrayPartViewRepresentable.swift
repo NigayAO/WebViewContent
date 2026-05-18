@@ -9,7 +9,7 @@ public struct GrayPartViewRepresentable: UIViewRepresentable {
     public var closeAction: () -> Void
     public var keepOpenAction: () -> Void
 
-    public init(_ grayURL: URL, closeAction: @escaping() -> Void, keepOpenAction: @escaping() -> Void) {
+    public init(grayURL: URL, closeAction: @escaping() -> Void, keepOpenAction: @escaping() -> Void) {
         self.grayURL = grayURL
         self.closeAction = closeAction
         self.keepOpenAction = keepOpenAction
